@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-multipart
+openai
+anthropic
+google-generativeai
+pymupdf
+python-docx
+chromadb
+sentence-transformers
+pyyaml
+python-dotenv
+aiohttp
